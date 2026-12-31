@@ -2,7 +2,7 @@
 
 <h2>👨‍💻 Software Development Projects:</h2>
 
-- <b>Full Stack Web App (React, NodeJS, Azure, and Machine Learning Components)</b>
+- <b>Full Stack Web App (React, NodeJS, Azure, Python, Django and Flutter)</b>
 - [Image Analysis Middleware](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964)
     
 - <b>C# (.NET Desktop Applications)</b>
@@ -12,7 +12,7 @@
 
 </b></i>
 
-- [Cybersecurity-Labs)](https://github.com/Fredbruce123/ActiveDirectoryLab)
+- [Cybersecurity-Labs](https://github.com/Fredbruce123/ActiveDirectoryLab)
 
 <h2> Certification </h2>
 
