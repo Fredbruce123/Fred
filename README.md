@@ -3,10 +3,8 @@
 <h2>👨‍💻 Software Development Projects:</h2>
 
 - <b>Full Stack Web App (React, NodeJS, Azure, Python, Django and Flutter)</b>
-- [Image Analysis Middleware](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964)
     
 - <b>C# (.NET Desktop Applications)</b>
-- [Ransomware Proof of Concept (Encrypter)](https://github.com/joshmadakor1/EncrypterPOC)
   
 <h2>👨‍💻 Cybersecurity Projects </h2>
 
