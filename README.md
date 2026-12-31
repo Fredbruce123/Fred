@@ -4,7 +4,7 @@
 
 - <b>Full Stack Web App (React, NodeJS, Azure, Python, Django and Flutter)</b>
 
-- <b>C# (.NET Desktop Applications)</b>
+- <b>[C# (.NET Desktop Applications)](https://github.com/Fredbruce123/Desktop-Application-Projects)</b>
 
 <h2>👨‍💻 Website Development Projects:</h2>
 
